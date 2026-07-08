@@ -1,0 +1,13 @@
+# Local settings & secrets
+config.json
+
+# Saved browser session (keeps you logged in) -- never commit this
+chrome_profile/
+
+# Runtime output
+autobuy.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc

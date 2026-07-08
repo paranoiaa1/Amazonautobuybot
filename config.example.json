@@ -1,0 +1,20 @@
+{
+  "domain": "amazon.it",
+  "affiliate_tag": "",
+  "poll_interval_seconds": 3,
+  "headless": false,
+  "products": [
+    {
+      "asin": "B0CX5K5HKC",
+      "max_price": 360.0,
+      "autocheckout": false,
+      "label": "Example product 1"
+    },
+    {
+      "asin": "B07W6GNXZG",
+      "max_price": 10.0,
+      "autocheckout": false,
+      "label": "Example product 2"
+    }
+  ]
+}
